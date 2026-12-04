@@ -13,7 +13,7 @@ In Claude Code:
 /plugin install pdftomarkdown@pdftomarkdown
 ```
 
-Requirements: Node 18+ (for `npx`). No API key needed to start — the free demo tier converts the first page of any PDF. For full documents, get a free API key (20 starter pages once) in 30 seconds at **https://pdftomarkdown.dev/auth/github** and set:
+Requirements: a current Node 22, 24 or 26 release (for `npx`; the CLI declares `^22.23.4 || ^24.22.1 || >=26.12.1`). No API key needed to start — the free demo tier converts the first page of any PDF. For full documents, get a free API key (20 starter pages once) in 30 seconds at **https://pdftomarkdown.dev/auth/github** and set:
 
 ```sh
 export PDFTOMARKDOWN_API_KEY=your_key_here
