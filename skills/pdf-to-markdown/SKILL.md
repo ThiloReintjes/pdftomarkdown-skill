@@ -6,7 +6,7 @@ allowed-tools: Bash(npx pdftomarkdown:*)
 
 # Reading PDFs with pdftomarkdown
 
-Convert any PDF to markdown with one Bash command (requires Node 18+, nothing to install):
+Convert any PDF to markdown with one Bash command (requires a current Node 22, 24 or 26 release; nothing to install):
 
 ```bash
 npx pdftomarkdown <file.pdf | https://…/file.pdf>
